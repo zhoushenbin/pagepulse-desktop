@@ -1,0 +1,12 @@
+node_modules/
+out/
+dist/
+coverage/
+portfolio-media/
+.DS_Store
+*.log
+*.xlsx
+*.csv
+*.tsbuildinfo
+tmp/
+.env*
